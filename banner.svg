@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="100%" height="100%">
   <defs>
     
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -24,240 +24,125 @@
     </linearGradient>
 
     
-    <radialGradient id="cyanGlow" cx="20%" cy="30%" r="50%">
+    <radialGradient id="cyanGlow" cx="18%" cy="35%" r="45%">
       <stop offset="0%" stop-color="#00f2fe" stop-opacity="0.18" />
       <stop offset="100%" stop-color="#00f2fe" stop-opacity="0" />
     </radialGradient>
-    <radialGradient id="purpleGlow" cx="80%" cy="40%" r="55%">
-      <stop offset="0%" stop-color="#9333ea" stop-opacity="0.2" />
+    <radialGradient id="purpleGlow" cx="82%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#9333ea" stop-opacity="0.22" />
       <stop offset="100%" stop-color="#9333ea" stop-opacity="0" />
-    </radialGradient>
-    <radialGradient id="pinkGlow" cx="85%" cy="75%" r="40%">
-      <stop offset="0%" stop-color="#ec4899" stop-opacity="0.15" />
-      <stop offset="100%" stop-color="#ec4899" stop-opacity="0" />
     </radialGradient>
 
     <style>
       .mono { font-family: 'Fira Code', 'Courier New', monospace; font-weight: 500; }
       .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; }
-      
-      /* Animations */
-      @keyframes pulse {
-        0%, 100% { opacity: 0.35; transform: scale(1); }
-        50% { opacity: 1; transform: scale(1.08); }
-      }
-      @keyframes pulseDot {
-        0%, 100% { r: 3; opacity: 0.4; }
-        50% { r: 6; opacity: 1; }
-      }
-      @keyframes dash {
-        to { stroke-dashoffset: -40; }
-      }
-      @keyframes float {
-        0%, 100% { transform: translateY(0px); }
-        50% { transform: translateY(-8px); }
-      }
-      @keyframes rotateRing {
-        to { transform: rotate(360deg); }
-      }
-      @keyframes rotateRingCounter {
-        to { transform: rotate(-360deg); }
-      }
-      @keyframes blink {
-        0%, 100% { opacity: 1; }
-        50% { opacity: 0; }
-      }
-      @keyframes scan {
-        0% { stroke-dashoffset: 0; }
-        100% { stroke-dashoffset: -30; }
-      }
-
-      .pulse-slow { animation: pulse 3.5s ease-in-out infinite; }
-      .pulse-fast { animation: pulse 2s ease-in-out infinite; }
-      .pulse-dot { animation: pulseDot 2s ease-in-out infinite; transform-origin: center; }
-      .float-diag { animation: float 5s ease-in-out infinite; }
-      .rotate-cw { animation: rotateRing 25s linear infinite; transform-origin: 940px 240px; }
-      .rotate-ccw { animation: rotateRingCounter 35s linear infinite; transform-origin: 940px 240px; }
+      @keyframes pulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+      @keyframes dash { to { stroke-dashoffset: -40; } }
+      @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+      @keyframes floatY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
+      .pulse-slow { animation: pulse 3s ease-in-out infinite; }
+      .pulse-fast { animation: pulse 1.8s ease-in-out infinite; }
       .flow-dash { stroke-dasharray: 6, 4; animation: dash 2s linear infinite; }
       .flow-dash-fast { stroke-dasharray: 5, 3; animation: dash 1.2s linear infinite; }
       .blink-cursor { animation: blink 1.2s step-end infinite; }
+      .float-inner { animation: floatY 4.5s ease-in-out infinite; }
     </style>
   </defs>
 
   
-  <rect width="1200" height="640" fill="#040711" />
+  <rect x="2" y="2" width="1196" height="416" rx="18" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="2" />
+  <rect x="2" y="2" width="1196" height="416" rx="18" fill="url(#cyanGlow)" />
+  <rect x="2" y="2" width="1196" height="416" rx="18" fill="url(#purpleGlow)" />
 
   
-  <g transform="translate(45, 35)">
-    <text x="0" y="0" fill="#64748b" font-size="11" class="mono">harshaprageeth032-hue / README.md</text>
+  <g fill="#ffffff" opacity="0.04">
+    <circle cx="60" cy="60" r="1.2" /><circle cx="140" cy="60" r="1.2" /><circle cx="220" cy="60" r="1.2" /><circle cx="300" cy="60" r="1.2" />
+    <circle cx="60" cy="140" r="1.2" /><circle cx="140" cy="140" r="1.2" /><circle cx="220" cy="140" r="1.2" /><circle cx="300" cy="140" r="1.2" />
+    <circle cx="60" cy="220" r="1.2" /><circle cx="140" cy="220" r="1.2" /><circle cx="220" cy="220" r="1.2" /><circle cx="300" cy="220" r="1.2" />
+    <circle cx="60" cy="300" r="1.2" /><circle cx="140" cy="300" r="1.2" /><circle cx="220" cy="300" r="1.2" /><circle cx="300" cy="300" r="1.2" />
+    <circle cx="60" cy="360" r="1.2" /><circle cx="140" cy="360" r="1.2" /><circle cx="220" cy="360" r="1.2" /><circle cx="300" cy="360" r="1.2" />
   </g>
 
   
-  <g transform="translate(30, 50)">
-    <rect width="1140" height="460" rx="18" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="1.8" />
-    <rect width="1140" height="460" rx="18" fill="url(#cyanGlow)" />
-    <rect width="1140" height="460" rx="18" fill="url(#purpleGlow)" />
-    <rect width="1140" height="460" rx="18" fill="url(#pinkGlow)" />
+  <g transform="translate(60, 48)">
+    
+    <rect x="0" y="0" width="235" height="28" rx="14" fill="#0b1329" stroke="#00f2fe" stroke-opacity="0.45" stroke-width="1" />
+    <circle cx="18" cy="14" r="4" fill="#22c55e" class="pulse-slow" />
+    <text x="32" y="18" fill="#38bdf8" font-size="11" letter-spacing="1.2" class="mono">SYSTEM ONLINE • SRI LANKA</text>
 
     
-    <g fill="#ffffff" opacity="0.03">
-      <circle cx="60" cy="50" r="1" /><circle cx="120" cy="50" r="1" /><circle cx="180" cy="50" r="1" /><circle cx="240" cy="50" r="1" /><circle cx="300" cy="50" r="1" /><circle cx="360" cy="50" r="1" />
-      <circle cx="60" cy="110" r="1" /><circle cx="120" cy="110" r="1" /><circle cx="180" cy="110" r="1" /><circle cx="240" cy="110" r="1" /><circle cx="300" cy="110" r="1" /><circle cx="360" cy="110" r="1" />
-      <circle cx="60" cy="170" r="1" /><circle cx="120" cy="170" r="1" /><circle cx="180" cy="170" r="1" /><circle cx="240" cy="170" r="1" /><circle cx="300" cy="170" r="1" /><circle cx="360" cy="170" r="1" />
-      <circle cx="60" cy="230" r="1" /><circle cx="120" cy="230" r="1" /><circle cx="180" cy="230" r="1" /><circle cx="240" cy="230" r="1" /><circle cx="300" cy="230" r="1" /><circle cx="360" cy="230" r="1" />
-      <circle cx="60" cy="290" r="1" /><circle cx="120" cy="290" r="1" /><circle cx="180" cy="290" r="1" /><circle cx="240" cy="290" r="1" /><circle cx="300" cy="290" r="1" /><circle cx="360" cy="290" r="1" />
-      <circle cx="60" cy="350" r="1" /><circle cx="120" cy="350" r="1" /><circle cx="180" cy="350" r="1" /><circle cx="240" cy="350" r="1" /><circle cx="300" cy="350" r="1" /><circle cx="360" cy="350" r="1" />
-      <circle cx="60" cy="410" r="1" /><circle cx="120" cy="410" r="1" /><circle cx="180" cy="410" r="1" /><circle cx="240" cy="410" r="1" /><circle cx="300" cy="410" r="1" /><circle cx="360" cy="410" r="1" />
+    <text x="0" y="102" fill="url(#nameGrad)" font-size="56" font-weight="800" letter-spacing="-0.5" class="sans">Harsha Wijerathne</text>
+
+    
+    <text x="2" y="140" fill="#e2e8f0" font-size="14.5" font-weight="700" letter-spacing="2.8" class="sans">ASPIRING AI SECURITY ENGINEER • MLSECOPS</text>
+
+    
+    <text x="2" y="176" fill="#94a3b8" font-size="14" class="sans">Securing intelligent systems, LLM pipelines &amp; agentic AI —</text>
+    <text x="2" y="198" fill="#94a3b8" font-size="14" class="sans">auditing, hardening, and building resilient ML architecture.</text>
+
+    
+    <g transform="translate(0, 230)">
+      <rect x="0" y="0" width="150" height="28" rx="6" fill="#0d1b38" stroke="#00f2fe" stroke-opacity="0.5" stroke-width="1" />
+      <text x="75" y="18" fill="#00f2fe" font-size="11" font-weight="600" text-anchor="middle" class="mono">OWASP LLM TOP 10</text>
+
+      <rect x="164" y="0" width="152" height="28" rx="6" fill="#181335" stroke="#9333ea" stroke-opacity="0.5" stroke-width="1" />
+      <text x="240" y="18" fill="#c084fc" font-size="11" font-weight="600" text-anchor="middle" class="mono">MLSECOPS AUDITING</text>
+
+      <rect x="330" y="0" width="145" height="28" rx="6" fill="#201128" stroke="#ec4899" stroke-opacity="0.5" stroke-width="1" />
+      <text x="402.5" y="18" fill="#f472b6" font-size="11" font-weight="600" text-anchor="middle" class="mono">AI RED TEAMING</text>
     </g>
 
     
-    <g transform="translate(45, 36)">
-      <rect width="215" height="26" rx="13" fill="#0b1329" stroke="#00f2fe" stroke-opacity="0.4" stroke-width="1" />
-      <circle cx="16" cy="13" r="4" fill="#22c55e" class="pulse-slow" />
-      <text x="28" y="17" fill="#38bdf8" font-size="10.5" letter-spacing="1.2" class="mono">SYSTEM ONLINE • SRI LANKA</text>
-    </g>
-
-    
-    <g transform="translate(45, 122)">
-      
-      <text x="0" y="0" fill="url(#nameGrad)" font-size="54" font-weight="800" letter-spacing="-0.5" class="sans">Harsha Wijerathne</text>
-      
-      
-      <text x="2" y="36" fill="#e2e8f0" font-size="15.5" font-weight="700" letter-spacing="3" class="sans">ASPIRING AI SECURITY ENGINEER • MLSECOPS • LLM RED TEAMING</text>
-      
-      
-      <text x="2" y="66" fill="#94a3b8" font-size="14" font-weight="400" class="sans">Securing intelligent systems, LLM pipelines &amp; agentic AI — auditing, hardening,</text>
-      <text x="2" y="86" fill="#94a3b8" font-size="14" font-weight="400" class="sans">and building resilient machine learning architecture.</text>
-    </g>
-
-    
-    <g transform="translate(45, 255)">
-      
-      <g>
-        <rect width="145" height="28" rx="6" fill="#0d1b38" stroke="#00f2fe" stroke-opacity="0.5" stroke-width="1" />
-        <text x="72.5" y="18" fill="#00f2fe" font-size="11" font-weight="600" text-anchor="middle" class="mono">OWASP LLM TOP 10</text>
-      </g>
-      
-      <g transform="translate(160, 0)">
-        <rect width="145" height="28" rx="6" fill="#181335" stroke="#9333ea" stroke-opacity="0.5" stroke-width="1" />
-        <text x="72.5" y="18" fill="#c084fc" font-size="11" font-weight="600" text-anchor="middle" class="mono">MLSECOPS AUDITING</text>
-      </g>
-      
-      <g transform="translate(320, 0)">
-        <rect width="140" height="28" rx="6" fill="#201128" stroke="#ec4899" stroke-opacity="0.5" stroke-width="1" />
-        <text x="70" y="18" fill="#f472b6" font-size="11" font-weight="600" text-anchor="middle" class="mono">AI RED TEAMING</text>
-      </g>
-    </g>
-
-    
-    <g transform="translate(45, 335)">
+    <g transform="translate(2, 305)">
       <text x="0" y="0" fill="#38bdf8" font-size="13" class="mono">&gt;</text>
       <text x="18" y="0" fill="#e2e8f0" font-size="13" class="mono">github.com/harshaprageeth032-hue</text>
-      <rect x="290" y="-12" width="8" height="15" fill="#00f2fe" class="blink-cursor" />
-    </g>
-
-    
-    <g transform="translate(730, -10)" class="float-diag">
-      
-      <circle cx="210" cy="240" r="160" fill="none" stroke="#1e293b" stroke-width="1" stroke-dasharray="4, 4" />
-      <circle cx="210" cy="240" r="135" fill="none" stroke="#9333ea" stroke-opacity="0.15" stroke-width="1.5" class="rotate-ccw" stroke-dasharray="8, 6" />
-      <circle cx="210" cy="240" r="105" fill="none" stroke="#00f2fe" stroke-opacity="0.2" stroke-width="1.2" class="rotate-cw" stroke-dasharray="12, 8" />
-
-      
-      
-      <path d="M 50 120 Q 110 120 160 160" fill="none" stroke="#38bdf8" stroke-width="1.5" class="flow-dash" />
-      <path d="M 50 200 Q 110 200 160 210" fill="none" stroke="#00f2fe" stroke-width="1.5" class="flow-dash-fast" />
-      <path d="M 50 280 Q 110 260 160 250" fill="none" stroke="#9333ea" stroke-width="1.5" class="flow-dash" />
-      <path d="M 50 360 Q 110 320 160 280" fill="none" stroke="#ec4899" stroke-width="1.5" class="flow-dash" />
-
-      
-      <path d="M 260 240 L 320 240" fill="none" stroke="#22c55e" stroke-width="2" class="flow-dash-fast" />
-
-      
-      <g stroke="#ef4444" stroke-width="1.5" stroke-opacity="0.8">
-        <line x1="80" y1="140" x2="155" y2="195" class="flow-dash-fast" />
-        <polygon points="155,195 149,190 151,197" fill="#ef4444" />
-        <line x1="120" y1="350" x2="165" y2="285" class="flow-dash-fast" />
-        <polygon points="165,285 158,287 163,293" fill="#ef4444" />
-      </g>
-
-      
-      <g transform="translate(210, 240)">
-        <circle cx="0" cy="0" r="42" fill="#080c21" stroke="#9333ea" stroke-width="2.5" />
-        <circle cx="0" cy="0" r="38" fill="#080c21" stroke="#00f2fe" stroke-opacity="0.3" stroke-width="1.5" class="pulse-slow" />
-        <text x="0" y="-4" fill="#ffffff" font-size="13" font-weight="800" text-anchor="middle" class="sans">LLM</text>
-        <text x="0" y="12" fill="#00f2fe" font-size="9.5" font-weight="600" text-anchor="middle" class="mono">CORE</text>
-      </g>
-
-      
-      <g transform="translate(140, 140)">
-        <circle cx="0" cy="0" r="18" fill="#0b172a" stroke="#38bdf8" stroke-width="2" />
-        <circle cx="0" cy="0" r="4" fill="#38bdf8" class="pulse-fast" />
-        <text x="-25" y="-23" fill="#38bdf8" font-size="9" font-weight="600" class="mono">GUARDRAILS</text>
-      </g>
-
-      
-      <g transform="translate(90, 205)">
-        <circle cx="0" cy="0" r="14" fill="#1c0a1a" stroke="#ec4899" stroke-width="1.5" />
-        <circle cx="0" cy="0" r="3" fill="#ec4899" class="pulse-slow" />
-        <text x="-65" y="-18" fill="#f472b6" font-size="9" font-weight="600" class="mono">PROMPT INJ.</text>
-      </g>
-
-      
-      <g transform="translate(145, 310)">
-        <circle cx="0" cy="0" r="16" fill="#0b172a" stroke="#9333ea" stroke-width="1.8" />
-        <circle cx="0" cy="0" r="3" fill="#c084fc" class="pulse-fast" />
-        <text x="-35" y="26" fill="#c084fc" font-size="9" font-weight="600" class="mono">SANITIZER</text>
-      </g>
-
-      
-      <g transform="translate(210, 80)">
-        <rect x="-45" y="-12" width="90" height="22" rx="5" fill="#091b29" stroke="#00f2fe" stroke-width="1" />
-        <text x="0" y="2" fill="#00f2fe" font-size="8" font-weight="700" text-anchor="middle" class="mono">INPUT SHIELD</text>
-      </g>
-
-      
-      <g transform="translate(325, 240)">
-        <circle cx="0" cy="0" r="24" fill="#061a1c" stroke="#00f2fe" stroke-width="2.2" />
-        <circle cx="0" cy="0" r="6" fill="#22c55e" class="pulse-dot" />
-        
-        <path d="M -5 -6 L 0 -10 L 5 -6 L 5 0 Q 5 5 0 8 Q -5 5 -5 0 Z" fill="none" stroke="#00f2fe" stroke-width="1.2" />
-        <text x="0" y="36" fill="#22c55e" font-size="9.5" font-weight="700" text-anchor="middle" class="mono">SECURE AGENT</text>
-      </g>
-
-      
-      <text x="35" y="112" fill="#64748b" font-size="8.5" class="mono">llm inputs</text>
-      <text x="30" y="190" fill="#f43f5e" font-size="8.5" class="mono">red team</text>
-      <text x="25" y="272" fill="#a855f7" font-size="8.5" class="mono">mlsecops</text>
+      <rect x="292" y="-11" width="8" height="14" fill="#00f2fe" class="blink-cursor" />
     </g>
   </g>
 
   
-  
-  <g transform="translate(600, 550)">
-    <text x="0" y="0" fill="#00f2fe" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="1.5" class="sans">
-      Securing Intelligent Systems: Learn • Build • Break • Defend
-    </text>
-  </g>
+  <g transform="translate(720, 0)">
+    <g class="float-inner">
+      
+      <circle cx="240" cy="210" r="150" fill="none" stroke="#1e293b" stroke-width="1" stroke-dasharray="4,4" />
+      <circle cx="240" cy="210" r="120" fill="none" stroke="#9333ea" stroke-opacity="0.25" stroke-width="1.5" stroke-dasharray="10,6" />
+      <circle cx="240" cy="210" r="90" fill="none" stroke="#00f2fe" stroke-opacity="0.25" stroke-width="1.2" stroke-dasharray="12,8" />
 
-  
-  <g transform="translate(600, 592)">
-    
-    <g transform="translate(-160, 0)">
-      <rect x="-65" y="-14" width="120" height="28" rx="14" fill="#0b1329" stroke="#38bdf8" stroke-width="1.2" />
-      <text x="-5" y="4" fill="#e2e8f0" font-size="11" font-weight="600" text-anchor="middle" class="mono">GITHUB</text>
-    </g>
+      
+      <path d="M 40 120 Q 100 120 155 160" fill="none" stroke="#38bdf8" stroke-width="1.5" class="flow-dash" />
+      <path d="M 40 210 L 185 210" fill="none" stroke="#ec4899" stroke-width="1.5" class="flow-dash-fast" />
+      <path d="M 40 300 Q 100 290 155 260" fill="none" stroke="#9333ea" stroke-width="1.5" class="flow-dash" />
+      <path d="M 285 210 L 355 210" fill="none" stroke="#22c55e" stroke-width="2" class="flow-dash-fast" />
 
-    
-    <g transform="translate(0, 0)">
-      <rect x="-65" y="-14" width="120" height="28" rx="14" fill="#0b1329" stroke="#0077b5" stroke-width="1.2" />
-      <text x="-5" y="4" fill="#e2e8f0" font-size="11" font-weight="600" text-anchor="middle" class="mono">LINKEDIN</text>
-    </g>
+      
+      <text x="15" y="108" fill="#64748b" font-size="10" class="mono">llm inputs</text>
+      <text x="15" y="198" fill="#f472b6" font-size="10" class="mono">red team</text>
+      <text x="15" y="318" fill="#a855f7" font-size="10" class="mono">mlsecops</text>
 
-    
-    <g transform="translate(160, 0)">
-      <rect x="-65" y="-14" width="120" height="28" rx="14" fill="#0b1329" stroke="#ea4335" stroke-width="1.2" />
-      <text x="-5" y="4" fill="#e2e8f0" font-size="11" font-weight="600" text-anchor="middle" class="mono">EMAIL</text>
+      
+      <rect x="190" y="62" width="100" height="22" rx="5" fill="#091b29" stroke="#00f2fe" stroke-width="1" />
+      <text x="240" y="77" fill="#00f2fe" font-size="9" font-weight="700" text-anchor="middle" class="mono">INPUT SHIELD</text>
+
+      
+      <circle cx="155" cy="160" r="15" fill="#0b172a" stroke="#38bdf8" stroke-width="2" />
+      <circle cx="155" cy="160" r="4" fill="#38bdf8" class="pulse-fast" />
+      <text x="115" y="138" fill="#38bdf8" font-size="9.5" font-weight="600" class="mono">GUARDRAILS</text>
+
+      
+      <circle cx="155" cy="260" r="15" fill="#0b172a" stroke="#9333ea" stroke-width="2" />
+      <circle cx="155" cy="260" r="4" fill="#c084fc" class="pulse-fast" />
+      <text x="122" y="290" fill="#c084fc" font-size="9.5" font-weight="600" class="mono">SANITIZER</text>
+
+      
+      <circle cx="240" cy="210" r="44" fill="#080c21" stroke="#9333ea" stroke-width="2.5" />
+      <circle cx="240" cy="210" r="37" fill="none" stroke="#00f2fe" stroke-opacity="0.35" stroke-width="1.5" class="pulse-slow" />
+      <text x="240" y="207" fill="#ffffff" font-size="14" font-weight="800" text-anchor="middle" class="sans">LLM</text>
+      <text x="240" y="224" fill="#00f2fe" font-size="10" font-weight="600" text-anchor="middle" class="mono">CORE</text>
+
+      
+      <circle cx="385" cy="210" r="24" fill="#061a1c" stroke="#00f2fe" stroke-width="2" />
+      <circle cx="385" cy="210" r="5" fill="#22c55e" class="pulse-slow" />
+      <text x="385" y="252" fill="#22c55e" font-size="10" font-weight="700" text-anchor="middle" class="mono">SECURE AGENT</text>
     </g>
   </g>
 </svg>
